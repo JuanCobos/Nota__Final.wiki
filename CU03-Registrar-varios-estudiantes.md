@@ -1,4 +1,4 @@
-### Cargar Tabla.
+### Registrar varios estudiantes.
 ## Identificación
 
 | Campo| Información|
