@@ -1,9 +1,9 @@
-### Cargar Tabla.
+### Registrar Estudiante.
 ## Identificación
 
 | Campo| Información|
 | -----| ---- |
-| Nombre |  Cargar Tabla |
+| Nombre |  Registrar Estudiante |
 | Descripción |  |
 | Datos entrada| Código del estudiante  (Obligatorio), nombre del estudiante  (Obligatorio),la materia(Obligatorio) y las 4 notas (Obligatorio). |
 | Datos salida| Tabla con datos |
