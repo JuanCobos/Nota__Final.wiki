@@ -24,4 +24,4 @@
 
 | Paso | Solución|
 | -----| ---- |
-| 1.Ingresa un codigo de un estudiante no registrado | 2.Llevar a "Generar Nota"  |
+| 1.Ingresa un codigo de un estudiante no registrado | 2.Llevar a pantalla de generar nota final  |
